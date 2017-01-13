@@ -21,6 +21,6 @@ The format of each element in `OreRegistry.json` has the following format:
 ```  
 The result can be `null`, and if so, Ex Nihilo Adscensio will also generate an ingot.
 
-This is an **array** of ores, so makes ure there's a comma between entries BETWEEN the square brackets.
+This is an **array** of ores, so makes sure there's a comma between entries BETWEEN the square brackets.
 Please note that a malformed JSON may not cause a crash, but may instead cause your custom recipe to not work. Please check the logs carefully.
 
